@@ -1,0 +1,67 @@
+ 
+  p{
+    font-family: roboto;
+    margin: 0;
+  }
+  .video-title {
+    font-family: roboto;
+    font-weight: bold;
+    font-size: 15px;
+    width: 260px;
+    line-height: 20px;
+    margin: 0 0 2px;
+  }
+  .video-stats {
+    font-family: roboto;
+    font-size: 12px;
+    color: #666;
+    margin: 0 0 4px;
+  }
+  .video-channel {
+    font-family: roboto;
+    font-size: 12px;
+    color: #666;
+    margin: 10px 0 0;
+  }
+  .video-content {
+    font-family: roboto;
+    font-size: 12px;
+    color: #666;
+    margin: 14px 0 0;
+  }
+  .apple-text {
+    font-family: roboto;
+    font-size: 12px;
+    background-color:rgb(227, 65, 64);
+    text-align: center;
+    padding: 18px;
+    color: white;
+    margin: 14px 0 50px;
+  }
+  .apple-logo-img {
+    width: 35px;
+    height: auto;
+    display: inline-block;
+    position: relative;
+    top: 6px;
+    left: -6px;
+  }
+  .apple-text .shopnow-link {
+    text-decoration: none;
+    color: inherit;
+    margin-left: 2px;
+  }
+  .apple-text .shopnow-link:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .youtube-logo-img {
+    width: 35px;
+    height: auto;
+    display: inline-block;
+    position: relative;
+    top:4px;
+    left: -4px;
+    
+    
+  }
